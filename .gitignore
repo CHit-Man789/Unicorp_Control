@@ -1,0 +1,6 @@
+.env
+bdd.sql
+
+qr_codes/
+
+phpqrcode/cache/
