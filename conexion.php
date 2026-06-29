@@ -1,9 +1,11 @@
 <?php
 date_default_timezone_set('America/La_Paz');
-$host = "localhost";
-$usuario = "root";
-$password = "";
-$bd = "unicorptec_guardias";
+
+
+$host = "DBHOST";
+$usuario = "DBUSER";
+$password = "DBPASSWORD";
+$bd = "BDNAME";
 
 $conexion = new mysqli($host, $usuario, $password, $bd);
 
